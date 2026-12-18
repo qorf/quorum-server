@@ -38,7 +38,7 @@ services:
         && cp /Quorum/Library/Compiled/Run/load.data /quorum-website/QuorumWebsite/html/script/load.data
         && cp /Quorum/Library/Compiled/Run/load.wasm /quorum-website/QuorumWebsite/html/script/load.wasm
         && cd /Quorum
-        && java -Xmx2g -jar Quorum.jar -server"
+        && java -Xmx1g -jar Quorum.jar -server"
   quorum_database_server:
     image: andreasstefik/quorum-database-server:4.0.0
     #image: local_quorum_database
@@ -71,7 +71,7 @@ services:
         && cp -r /QuorumDatabase/Libraries /QuorumDatabase/html/
         && cp /QuorumDatabase/libraries.html /QuorumDatabase/html/
         && cp /QuorumDatabase/blocks/blockEditor.js /QuorumDatabase/html/script/blockEditor.js
-        && java -Xmx2g -jar QuorumDatabase.jar"
+        && java -Xmx1g -jar QuorumDatabase.jar"
   redis:
     image: redis:7.0
     container_name: redis
